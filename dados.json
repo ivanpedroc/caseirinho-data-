@@ -1,0 +1,17 @@
+{
+  "promocoes": [
+    "Bolo de Chocolate 1kg — 10% OFF até domingo!",
+    "Combo 50 salgados + 1 refri — R$ 64,90"
+  ],
+  "novidades": [
+    "Torta de Limão (novidade!)",
+    "Coxinha de Frango Cremosa"
+  ],
+  "precos": [
+    {"categoria": "Bolos", "item": "Bolo de Chocolate 1kg", "preco": 59.9},
+    {"categoria": "Bolos", "item": "Bolo de Cenoura 1kg", "preco": 54.9},
+    {"categoria": "Salgados", "item": "Coxinha (unidade)", "preco": 4.0},
+    {"categoria": "Salgados", "item": "Kibe (unidade)", "preco": 4.0}
+  ]
+}
+  
