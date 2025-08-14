@@ -1,4 +1,16 @@
-  {
-  "promocao": "Bolo de Chocolate 1kg — 10% OFF até domingo!\nCombo 50 salgados + 1 refri — R$ 64,90\nTorta de Limão — promoção especial R$ 45,00",
-  "tabela_precos": "Bolo de Chocolate 1kg — R$ 59,90\nBolo de Cenoura 1kg — R$ 54,90\nBolo de Fubá com Goiabada 1kg — R$ 52,00\nBolo de Leite Ninho com Morango 1kg — R$ 69,90\nTorta de Limão — R$ 48,00\nTorta de Maracujá — R$ 48,00\nTorta de Chocolate — R$ 50,00\nCoxinha (unidade) — R$ 4,00\nKibe (unidade) — R$ 4,00\nEmpada de Frango (unidade) — R$ 5,00\nEnroladinho de Salsicha (unidade) — R$ 4,50\nPastel de Carne (unidade) — R$ 5,00\nEsfirra de Carne (unidade) — R$ 5,00\nMini Pão de Queijo (10 unid.) — R$ 8,00\nMini Pizza (unidade) — R$ 6,00"
+{
+  "promocoes": [
+    "Bolo de Cenoura com calda de chocolate: Apenas R$ 20,00",
+    "Kit Festa: 1 bolo pequeno + 20 salgados por R$ 50,00",
+    "Comprando 3 bolos pequenos, o 4º sai pela metade do preço!",
+    "Bolo de Fubá com goiabada, na promoção desta semana por R$ 22,00."
+  ],
+  "tabela_precos": [
+    "Bolos Caseiros (diversos sabores): R$ 25,00",
+    "Bolos Recheados (pequeno): R$ 45,00",
+    "Bolos Recheados (grande): R$ 70,00",
+    "Salgados (cento): R$ 120,00",
+    "Pão de Queijo: R$ 5,00 a unidade",
+    "Docinhos (cento): R$ 100,00"
+  ]
 }
