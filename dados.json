@@ -1,17 +1,4 @@
-{
-  "promocoes": [
-    "Bolo de Chocolate 1kg — 10% OFF até domingo!",
-    "Combo 50 salgados + 1 refri — R$ 64,90"
-  ],
-  "novidades": [
-    "Torta de Limão (novidade!)",
-    "Coxinha de Frango Cremosa"
-  ],
-  "precos": [
-    {"categoria": "Bolos", "item": "Bolo de Chocolate 1kg", "preco": 59.9},
-    {"categoria": "Bolos", "item": "Bolo de Cenoura 1kg", "preco": 54.9},
-    {"categoria": "Salgados", "item": "Coxinha (unidade)", "preco": 4.0},
-    {"categoria": "Salgados", "item": "Kibe (unidade)", "preco": 4.0}
-  ]
+  {
+  "promocao": "Bolo de Chocolate 1kg — 10% OFF até domingo!\nCombo 50 salgados + 1 refri — R$ 64,90\nTorta de Limão — promoção especial R$ 45,00",
+  "tabela_precos": "Bolo de Chocolate 1kg — R$ 59,90\nBolo de Cenoura 1kg — R$ 54,90\nBolo de Fubá com Goiabada 1kg — R$ 52,00\nBolo de Leite Ninho com Morango 1kg — R$ 69,90\nTorta de Limão — R$ 48,00\nTorta de Maracujá — R$ 48,00\nTorta de Chocolate — R$ 50,00\nCoxinha (unidade) — R$ 4,00\nKibe (unidade) — R$ 4,00\nEmpada de Frango (unidade) — R$ 5,00\nEnroladinho de Salsicha (unidade) — R$ 4,50\nPastel de Carne (unidade) — R$ 5,00\nEsfirra de Carne (unidade) — R$ 5,00\nMini Pão de Queijo (10 unid.) — R$ 8,00\nMini Pizza (unidade) — R$ 6,00"
 }
-  
